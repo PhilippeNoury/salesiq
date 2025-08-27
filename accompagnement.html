@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accompagnement — Tourisme durable · Tourisme Démo</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <link rel="stylesheet" href="assets/css/site.css" />
+
+  <script defer src="assets/js/nav.js"></script>
+</head>
+<body data-enhanced='true' data-enhanced='true'>
+<header id="site-header" role="banner">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="Aller à l’accueil">
+      <span class="brand-logo" aria-hidden="true"></span>
+      <span>Tourisme Bretagne – Espace Pro</span>
+    </a>
+    <nav class="nav" role="navigation" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li>
+          <button type="button" aria-haspopup="true" aria-expanded="false">Toutes les pages</button>
+          <div class="submenu" role="menu" style="max-height:60vh;overflow:auto">
+            <a href="abonnement.html">Abonnements · Tourisme Démo</a><a href="accompagnement.html">Accompagnement — Tourisme durable · Tourisme Démo</a><a href="agir-pour-la-mobilite-de-vos-clients-enjeux-et-solutions-pratiques.html">Agir pour la mobilité de vos clients : enjeux et solutions pratiques</a><a href="atelier.html">Atelier — Maîtriser mon parcours client · Tourisme Démo</a><a href="breizhcamp-2-jours-pour-booster-votre-projet-touristique.html">BreizhCamp : 2 jours pour booster votre projet touristique</a><a href="index.html">Accueil · Tourisme Démo</a><a href="jaccueille-des-clienteles-sans-voiture.html">J'accueille des clientèles sans voiture</a><a href="jadapte-mon-entreprise-au-changement-climatique.html">J'adapte mon entreprise au changement climatique</a><a href="je-booste-ma-visibilite-en-ligne-avec-le-site-voyagistes.html">Je booste ma visibilité en ligne avec le site voyagistes</a><a href="je-cree-mes-plats-signature-bretons.html">Je crée mes plats signature bretons</a><a href="je-renforce-ma-visibilite-sur-le-web-avec-tourismebretagne-com.html">Je renforce ma visibilité sur le web avec tourismebretagne.com</a><a href="joptimise-la-qualite-de-mon-accueil.html">J'optimise la qualité de mon accueil</a><a href="joptimise-mes-relations-presse.html">J'optimise mes relations presse</a><a href="les-fondamentaux-du-tourisme-responsable.html">Les fondamentaux du tourisme responsable</a><a href="maitriser-mon-parcours-client-de-a-a-z.html">Maitriser mon parcours client de A à Z</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button id="burger" class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer">≡</button>
+    </div>
+  </div>
+  <div id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-label="Menu">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.75rem">
+        <strong>Menu</strong>
+        <button class="burger" onclick="document.querySelector('#burger').click()">✕</button>
+      </div>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><details open><summary>Toutes les pages</summary>
+          <div style="display:grid;gap:.25rem;margin:.25rem 0 .5rem 0; max-height:60vh; overflow:auto">
+            <a href="abonnement.html">Abonnements · Tourisme Démo</a><a href="accompagnement.html">Accompagnement — Tourisme durable · Tourisme Démo</a><a href="agir-pour-la-mobilite-de-vos-clients-enjeux-et-solutions-pratiques.html">Agir pour la mobilité de vos clients : enjeux et solutions pratiques</a><a href="atelier.html">Atelier — Maîtriser mon parcours client · Tourisme Démo</a><a href="breizhcamp-2-jours-pour-booster-votre-projet-touristique.html">BreizhCamp : 2 jours pour booster votre projet touristique</a><a href="index.html">Accueil · Tourisme Démo</a><a href="jaccueille-des-clienteles-sans-voiture.html">J'accueille des clientèles sans voiture</a><a href="jadapte-mon-entreprise-au-changement-climatique.html">J'adapte mon entreprise au changement climatique</a><a href="je-booste-ma-visibilite-en-ligne-avec-le-site-voyagistes.html">Je booste ma visibilité en ligne avec le site voyagistes</a><a href="je-cree-mes-plats-signature-bretons.html">Je crée mes plats signature bretons</a><a href="je-renforce-ma-visibilite-sur-le-web-avec-tourismebretagne-com.html">Je renforce ma visibilité sur le web avec tourismebretagne.com</a><a href="joptimise-la-qualite-de-mon-accueil.html">J'optimise la qualité de mon accueil</a><a href="joptimise-mes-relations-presse.html">J'optimise mes relations presse</a><a href="les-fondamentaux-du-tourisme-responsable.html">Les fondamentaux du tourisme responsable</a><a href="maitriser-mon-parcours-client-de-a-a-z.html">Maitriser mon parcours client de A à Z</a>
+          </div>
+        </details></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+
+<div id="promo-popup" class="promo-popup">
+  <button id="popup-close" class="popup-close" aria-label="Fermer">&times;</button>
+  <a href="abonnement.html" class="popup-link" aria-label="Découvrir nos abonnements">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600&auto=format&fit=crop" alt="Illustration">
+    <div class="popup-content">
+      <h4>Plongez au cœur de l’expérience</h4>
+      <p>📈 Débloquez des ressources exclusives pour gagner en visibilité et développer votre business.</p>
+      <span class="popup-cta">— Découvrir nos abonnements</span>
+    </div>
+  </a>
+</div>
+<button id="scrollTopBtn" class="scroll-top-btn" title="Remonter en haut">↑</button>
+
+  
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <!-- You can replace with a logo image if desired -->
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="2"/>
+        <path d="M7 13.5L11 17l6-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Tourisme Démo</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a href="atelier.html">Atelier</a>
+      <a href="accompagnement.html">Accompagnement</a>
+      <a href="abonnement.html" class="cta">Abonnements</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <section class="section">
+      <span class="badge">Accompagnement</span>
+      <h1>Améliorer mes pratiques éco‑responsables</h1>
+      <p>Diagnostic, plan d’actions et ressources pour accélérer vos transitions : énergie,
+      mobilité, achats, gestion de l’eau et des déchets, sensibilisation des équipes.</p>
+
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>Diagnostic express</h3>
+          <p>Un premier état des lieux sur 8 axes clés pour identifier les leviers prioritaires.</p>
+        </div>
+        <div class="card">
+          <h3>Feuille de route</h3>
+          <p>Un plan d’actions sur 90 jours avec des mesures concrètes et mesurables.</p>
+        </div>
+        <div class="card">
+          <h3>Suivi & impacts</h3>
+          <p>Accompagnement à la mise en œuvre et indicateurs pour suivre vos progrès.</p>
+        </div>
+      </div>
+
+      <div class="notice" style="margin-top:18px">
+        <strong>Envie d’en parler ?</strong> Ouvrez le widget de chat (Zoho SalesIQ) une fois intégré
+        pour échanger en direct pendant votre visite.
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container inner">
+      <div>© Démo</div>
+      <div class="small">Exemple d’accompagnement — contenu fictif pour la démonstration.</div>
+    </div>
+  </footer>
+
+  
+
+
+
+<script>
+(function(){
+  var isAbonnement = window.location.pathname.includes('abonnement.html');
+  if(!isAbonnement){
+    var closeBtn = document.getElementById('popup-close');
+    if(closeBtn){
+      closeBtn.addEventListener('click', function(e){
+        e.preventDefault();
+        var p = document.getElementById('promo-popup');
+        if(p) p.style.display = 'none';
+      });
+    }
+  } else {
+    var p = document.getElementById('promo-popup');
+    if(p) p.style.display = 'none';
+  }
+  // Scroll-to-top button
+  var scrollBtn = document.getElementById("scrollTopBtn");
+  function toggleBtn(){
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+      scrollBtn.style.display = "block";
+    } else {
+      scrollBtn.style.display = "none";
+    }
+  }
+  window.addEventListener('scroll', toggleBtn);
+  toggleBtn();
+  if(scrollBtn){
+    scrollBtn.addEventListener("click", function(){
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+  }
+})();
+</script>
+
+
+
+
+<footer id="site-footer" role="contentinfo">
+  <div class="container cols">
+    <div>
+      <div class="brand"><span class="brand-logo"></span><span>Tourisme Bretagne – Espace Pro</span></div>
+      <p><small>© 2025 • Tous droits réservés • <span class="badge">Responsive</span> <span class="badge">Accessibilité AA</span></small></p>
+    </div>
+    <div><strong>Pages 1</strong><div style='display:grid;gap:.25rem;margin-top:.5rem'><a href="abonnement.html">Abonnements · Tourisme Démo</a><a href="atelier.html">Atelier — Maîtriser mon parcours client · Tourisme Démo</a><a href="jaccueille-des-clienteles-sans-voiture.html">J'accueille des clientèles sans voiture</a><a href="je-cree-mes-plats-signature-bretons.html">Je crée mes plats signature bretons</a><a href="joptimise-mes-relations-presse.html">J'optimise mes relations presse</a></div></div><div><strong>Pages 2</strong><div style='display:grid;gap:.25rem;margin-top:.5rem'><a href="accompagnement.html">Accompagnement — Tourisme durable · Tourisme Démo</a><a href="breizhcamp-2-jours-pour-booster-votre-projet-touristique.html">BreizhCamp : 2 jours pour booster votre projet touristique</a><a href="jadapte-mon-entreprise-au-changement-climatique.html">J'adapte mon entreprise au changement climatique</a><a href="je-renforce-ma-visibilite-sur-le-web-avec-tourismebretagne-com.html">Je renforce ma visibilité sur le web avec tourismebretagne.com</a><a href="les-fondamentaux-du-tourisme-responsable.html">Les fondamentaux du tourisme responsable</a></div></div><div><strong>Pages 3</strong><div style='display:grid;gap:.25rem;margin-top:.5rem'><a href="agir-pour-la-mobilite-de-vos-clients-enjeux-et-solutions-pratiques.html">Agir pour la mobilité de vos clients : enjeux et solutions pratiques</a><a href="index.html">Accueil · Tourisme Démo</a><a href="je-booste-ma-visibilite-en-ligne-avec-le-site-voyagistes.html">Je booste ma visibilité en ligne avec le site voyagistes</a><a href="joptimise-la-qualite-de-mon-accueil.html">J'optimise la qualité de mon accueil</a><a href="maitriser-mon-parcours-client-de-a-a-z.html">Maitriser mon parcours client de A à Z</a></div></div>
+  </div>
+</footer>
+<script>window.$zoho=window.$zoho || {};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}</script><script id="zsiqscript" src="https://salesiq.zohopublic.eu/widget?wc=siq8b2f71326c70204d8bc4e5a4ecb0b303aeec7c55cff25daac925d214324f4e32762176a9659eead795ecf65e4f4db2da" defer></script>
+</body>
+</html>
